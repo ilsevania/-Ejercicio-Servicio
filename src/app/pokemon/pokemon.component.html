@@ -1,0 +1,10 @@
+<div *ngIf="pokemone.name">
+  <h1>{{ pokemone.name | uppercase }}</h1>
+  <img [src]="pokemone.sprites?.other?.dream_world?.front_default" alt="Pokemon" width="150">
+
+  <p><strong>Altura:</strong> {{ pokemone.height }}</p>
+  <p><strong>Peso:</strong> {{ pokemone.weight }}</p>
+  <p><strong>Tipo:</strong> {{ pokemone.types?.[0]?.type?.name }}</p>
+  <p><strong>Experiencia base:</strong> {{ pokemone.base_experience }}</p>
+  <p><strong>Habilidad:</strong> {{ pokemone.abilities?.[0]?.ability?.name }}</p>
+</div>
